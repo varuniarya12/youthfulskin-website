@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Youthful Skin – Luxury anti-aging skincare. Defy Age. Embrace Glow."/>
+  <title>Youthful Skin | Defy Age. Embrace Glow.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ======= NAVBAR ======= -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="logo"><span class="logo-star">✦</span> Youthful Skin</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="cart-btn" id="cartBtn" aria-label="Cart">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span class="cart-bubble" id="cartCount">0</span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ======= HERO ======= -->
+<section id="hero">
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <!-- Floating sparkles -->
+  <div class="sparkle s1">✦</div>
+  <div class="sparkle s2">◇</div>
+  <div class="sparkle s3">✦</div>
+  <div class="sparkle s4">◇</div>
+  <div class="sparkle s5">✦</div>
+  <div class="sparkle s6">○</div>
+
+  <div class="hero-content">
+    <p class="hero-label">Anti-Gravity Skincare</p>
+    <h1 class="hero-title">Defy Age.<br/><em>Embrace Glow.</em></h1>
+    <p class="hero-sub">Science-powered luxury skincare that lifts, renews,<br/>and transcends the boundaries of time.</p>
+    <div class="hero-btns">
+      <a href="#products" class="btn-fill">Shop Now</a>
+      <a href="#about" class="btn-outline">Our Story</a>
+    </div>
+    <div class="scroll-hint"><span>Scroll</span><div class="scroll-bar"></div></div>
+  </div>
+</section>
+
+<!-- ======= PRODUCTS ======= -->
+<section id="products">
+  <div class="container">
+    <div class="sec-head reveal">
+      <h2 class="sec-title">Elevate Your Ritual</h2>
+      <p class="sec-sub">Five powerhouse formulas engineered to defy gravity and time.</p>
+    </div>
+    <div class="products-row">
+
+      <!-- Card 1 -->
+      <article class="prod-card reveal" data-i="0">
+        <div class="prod-img-box" style="background:linear-gradient(135deg,#e8d5ff,#c4a8ff,#9b7fe8);">
+          <span class="prod-badge">Bestseller</span>
+          <img src="images/serum.png" alt="Anti-Gravity Lifting Serum" class="prod-img"/>
+        </div>
+        <div class="prod-body">
+          <h3 class="prod-name">Anti-Gravity Lifting Serum</h3>
+          <p class="prod-desc">Defies gravity with peptide-rich formula that visibly lifts and firms in 14 days.</p>
+          <div class="prod-footer">
+            <span class="prod-price">$89</span>
+            <button class="btn-cart" data-name="Anti-Gravity Lifting Serum">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="prod-card reveal" data-i="1">
+        <div class="prod-img-box" style="background:linear-gradient(135deg,#ffd6e8,#ffb3d1,#e8a0bc);">
+          <img src="images/cream.png" alt="Collagen Boost Night Cream" class="prod-img"/>
+        </div>
+        <div class="prod-body">
+          <h3 class="prod-name">Collagen Boost Night Cream</h3>
+          <p class="prod-desc">Replenishes collagen overnight, leaving skin plump, dewy, and deeply nourished.</p>
+          <div class="prod-footer">
+            <span class="prod-price">$74</span>
+            <button class="btn-cart" data-name="Collagen Boost Night Cream">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="prod-card reveal" data-i="2">
+        <div class="prod-img-box" style="background:linear-gradient(135deg,#d4f0ff,#a8d8f0,#7bc4e8);">
+          <img src="images/moisturizer.png" alt="Hydrating Glow Moisturizer" class="prod-img"/>
+        </div>
+        <div class="prod-body">
+          <h3 class="prod-name">Hydrating Glow Moisturizer</h3>
+          <p class="prod-desc">Weightless hydration barrier locks in moisture for a luminous, glass-skin finish.</p>
+          <div class="prod-footer">
+            <span class="prod-price">$68</span>
+            <button class="btn-cart" data-name="Hydrating Glow Moisturizer">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="prod-card reveal" data-i="3">
+        <div class="prod-img-box" style="background:linear-gradient(135deg,#fff3cc,#ffd980,#f5b942);">
+          <img src="images/products_group.png" alt="Vitamin C Radiance Elixir" class="prod-img" style="object-position:right top;"/>
+        </div>
+        <div class="prod-body">
+          <h3 class="prod-name">Vitamin C Radiance Elixir</h3>
+          <p class="prod-desc">Supercharged Vitamin C brightens dark spots and restores youthful radiance.</p>
+          <div class="prod-footer">
+            <span class="prod-price">$79</span>
+            <button class="btn-cart" data-name="Vitamin C Radiance Elixir">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="prod-card reveal" data-i="4">
+        <div class="prod-img-box" style="background:linear-gradient(135deg,#e8f5e8,#c8e8c8,#9ecf9e);">
+          <span class="prod-badge new-badge">New</span>
+          <img src="images/moisturizer.png" alt="Age Defense Sunscreen SPF 50" class="prod-img" style="filter:hue-rotate(80deg) saturate(0.7);"/>
+        </div>
+        <div class="prod-body">
+          <h3 class="prod-name">Age Defense Sunscreen SPF 50</h3>
+          <p class="prod-desc">Broad-spectrum shield with antioxidants — weightless, invisible, skin-loving.</p>
+          <div class="prod-footer">
+            <span class="prod-price">$58</span>
+            <button class="btn-cart" data-name="Age Defense Sunscreen SPF 50">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======= TESTIMONIALS ======= -->
+<section id="testimonials">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="sec-label">Real Results</p>
+      <h2 class="sec-title serif-lg">Loved By Thousands</h2>
+    </div>
+    <div class="slider-wrap">
+      <div class="slider-track" id="sliderTrack">
+
+        <div class="tcard">
+          <div class="stars">★★★★★</div>
+          <p class="tquote">"The Sunscreen is the only SPF I've found that doesn't leave a white cast or feel heavy. It's become my holy grail for daily protection."</p>
+          <div class="tauthor"><div class="avatar">P</div><div><strong>Priya Sharma</strong><span>Verified Buyer · Age 36</span></div></div>
+        </div>
+
+        <div class="tcard">
+          <div class="stars">★★★★★</div>
+          <p class="tquote">"The Glow Moisturizer is liquid magic. My skin looks glass-like every morning — I've had strangers stop me to ask what I use."</p>
+          <div class="tauthor"><div class="avatar">L</div><div><strong>Laura Evans</strong><span>Verified Buyer · Age 41</span></div></div>
+        </div>
+
+        <div class="tcard">
+          <div class="stars">★★★★★</div>
+          <p class="tquote">"After 4 weeks with the Anti-Gravity Serum, my friends asked if I had work done. My skin is visibly lifted and so much firmer."</p>
+          <div class="tauthor"><div class="avatar">S</div><div><strong>Sophia R.</strong><span>Verified Buyer · Age 42</span></div></div>
+        </div>
+
+        <div class="tcard">
+          <div class="stars">★★★★★</div>
+          <p class="tquote">"As a dermatologist I'm selective. Youthful Skin's ingredient science is impeccable. I recommend the full collection to my patients."</p>
+          <div class="tauthor"><div class="avatar">D</div><div><strong>Dr. Diana L.</strong><span>Dermatologist &amp; Customer</span></div></div>
+        </div>
+
+        <div class="tcard">
+          <div class="stars">★★★★★</div>
+          <p class="tquote">"The Vitamin C Elixir is everything. Even skin tone, zero dark spots, and a glow that people notice every single day."</p>
+          <div class="tauthor"><div class="avatar">A</div><div><strong>Amelia K.</strong><span>Verified Buyer · Age 35</span></div></div>
+        </div>
+
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+      <button class="sl-btn sl-prev" id="slPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="sl-btn sl-next" id="slNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ======= ABOUT ======= -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left reveal-left">
+        <div class="stats-card">
+          <p class="est">✦ EST. 2020 ✦</p>
+          <div class="stats-row">
+            <div class="stat"><span class="snum">10K+</span><span class="slbl">Happy Clients</span></div>
+            <div class="stat"><span class="snum">97%</span><span class="slbl">Saw Results</span></div>
+            <div class="stat"><span class="snum">5 ✦</span><span class="slbl">Avg Rating</span></div>
+          </div>
+          <div class="badge-pills">
+            <span class="pill">Cruelty-Free</span>
+            <span class="pill">Clinically Tested</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-right reveal-right">
+        <p class="sec-label">Our Philosophy</p>
+        <h2 class="about-title">Where Science Meets<br/><em>Elegance</em></h2>
+        <p class="about-text">At Youthful Skin, we believe beauty is timeless. Inspired by the profound science of anti-gravity, our formulations work against the forces that age your skin — lifting, firming, and illuminating from within.</p>
+        <p class="about-text">Each product is crafted with the finest botanicals and clinically proven actives, designed for those who refuse to let time define their glow. Luxury without compromise. Science without complexity.</p>
+        <div class="about-pills">
+          <span>✦ Clean Beauty</span>
+          <span>✦ Dermatologist Approved</span>
+          <span>✦ Sustainable</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= CONTACT / FOOTER ======= -->
+<footer id="contact">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="fcol reveal-left">
+          <div class="footer-logo">✦ Youthful Skin</div>
+          <p class="footer-tagline">"Defy Age. Embrace Glow."</p>
+          <p class="footer-desc">Luxury anti-aging skincare powered by anti-gravity science. Ethically crafted. Clinically proven.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="fcol reveal">
+          <h4>Quick Links</h4>
+          <ul><li><a href="#hero">Home</a></li><li><a href="#about">Our Story</a></li><li><a href="#products">Shop</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#">Blog</a></li></ul>
+        </div>
+        <div class="fcol reveal">
+          <h4>Support</h4>
+          <ul><li><a href="#">FAQ</a></li><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li><li><a href="#">Skin Quiz</a></li><li><a href="#">Track Order</a></li></ul>
+        </div>
+        <div class="fcol reveal-right">
+          <h4>Get in Touch</h4>
+          <form id="contactForm" class="cform" novalidate>
+            <input type="text" id="fname" placeholder="Your Name" required/>
+            <input type="email" id="femail" placeholder="Email Address" required/>
+            <textarea id="fmsg" rows="4" placeholder="Your Message..."></textarea>
+            <button type="submit" class="btn-fill" style="width:100%;justify-content:center;">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            <p class="form-ok" id="formOk" style="display:none">✓ Thank you! We'll be in touch soon.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+      <p>© 2025 Youthful Skin. All rights reserved.</p>
+      <div style="display:flex;gap:20px;"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast notification -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+
+<!-- Chatbase Chatbot -->
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="9ZA04-uhg8nWW2IFMWEO7";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
+</body>
+</html>
